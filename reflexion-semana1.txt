@@ -1,1 +1,10 @@
-El
+El uso responsable de la información en internet 
+está directamente relacionado con la ciudadanía digital, ya que 
+implica actuar de manera ética al compartir contenidos. 
+Cuando una persona verifica la información antes de publicarla, 
+contribuye a una participación ciudadana más consciente y evita la desinformación. 
+Además, el uso de herramientas como Git permite organizar el trabajo 
+técnico de forma ordenada y transparente. 
+Git ayuda a llevar un control de cambios y facilita el trabajo colaborativo. 
+De esta manera, se promueve la responsabilidad tanto en el manejo de la información como en el desarrollo de proyectos. 
+En conjunto, estos elementos fortalecen una cultura digital basada en el respeto, la organización y la veracidad.
